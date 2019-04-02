@@ -61,7 +61,8 @@ alone). The content of the key file is a single long
 line that you must copy to the other `buser` account
 and append to the file `buser_home/.ssh/authorized_keys`.
 If the file does not exist, create it and verify that its
-privileges are set to 600 (a.k.a `rw-------`). These
+privileges are set to 600 (a.k.a `rw-------`) and 
+.ssh folder privileges are set to 700. These
 commands, sent from `phost` (where the BrainPortal
 is installed) do the following:
 
